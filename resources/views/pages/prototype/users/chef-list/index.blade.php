@@ -16,7 +16,7 @@
                         alt="Image here">
                 </div>
                 <div class="col-md-9">
-                    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Dolores sapiente quas at similique
+                    <p>Hello Food quas at similique
                         sunt! Officia quo suscipit nostrum aut alias?</p>
 
                     <a class="btn btn-primary" href="portfolio.html">View Profile</a>
